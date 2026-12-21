@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lumen Voice – Automated AI Calling and SMS System</title>
+<meta name="description" content="An AI voice agent that calls Tax Sales leads, follows up by SMS, books appointments and records everything in a CRM.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='9' fill='%23ffb347'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Fraunces:wght@600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+  <header class="top"><a class="logo" href="/"><span class="dot"></span>Lumen Voice</a>
+    <a class="btn ghost" href="app.html">Team login</a></header>
+  <section class="hero">
+    <div>
+      <h1>Every lead gets a call. <em>Every answer</em> gets a record.</h1>
+      <p>An AI voice agent that phones Tax Sales leads inside business hours, texts the ones who miss it, books a time with your sales team and files the result in your CRM.</p>
+      <a class="btn" href="app.html">Open the dashboard</a>
+    </div>
+    <div class="call" aria-hidden="true">
+      <small>Live call · Tax Sales</small><b>Connected to lead L-1002</b>
+      <div class="wave" id="wave"></div>
+      <div class="bubble">Hello, I’m calling about a Tax Sales opportunity. Is now a good time?</div>
+      <div class="bubble me">Yes, tell me more. Can we talk tomorrow afternoon?</div>
+      <div class="bubble">Of course. I have 2:00 PM and 4:00 PM free. Which suits you?</div>
+    </div>
+  </section>
+  <section class="s"><h2>How a lead travels</h2>
+    <div class="steps">
+      <div class="box"><div class="n">01</div><h3>Lead arrives</h3><p>A new Tax Sales lead is added to the queue and checked for a valid phone number.</p></div>
+      <div class="box"><div class="n">02</div><h3>The call</h3><p>Between 10 AM and 7 PM, Monday to Saturday, the AI agent introduces the opportunity and asks if the lead is interested.</p></div>
+      <div class="box"><div class="n">03</div><h3>The follow-up</h3><p>No answer? A text message goes out and the call is retried, up to three attempts. A reply triggers a second message.</p></div>
+      <div class="box"><div class="n">04</div><h3>The record</h3><p>Outcome, notes and the booked time are saved to the CRM so a person can pick up the conversation.</p></div>
+    </div></section>
+  <section class="s"><h2>What it takes care of</h2>
+    <div class="feats">
+      <div class="box"><h3>Business-hours only</h3><p>No call is placed outside the configured window.</p></div>
+      <div class="box"><h3>Three-attempt rule</h3><p>Unreachable leads are marked dead and leave the active queue, history kept.</p></div>
+      <div class="box"><h3>Real dates and slots</h3><p>The agent checks today’s date and free slots before offering a time.</p></div>
+      <div class="box"><h3>SMS reply loop</h3><p>Missed-call text, then an information message when the lead answers.</p></div>
+      <div class="box"><h3>One CRM</h3><p>Every call result is posted to Airtable, updated rather than duplicated.</p></div>
+      <div class="box"><h3>Human hand-off</h3><p>Hard questions and interested leads are passed to the sales team.</p></div>
+    </div></section>
+  <footer>Final Year Project · MNS University of Engineering and Technology, Multan · Supervisor: Ms. Sehrish Saleem<br>
+    Rana Sufyan Hassan · Ali Hussain · Ayesha Abid · Rameen Khurram</footer>
+</div>
+<script>
+var w=document.getElementById("wave");
+for(var i=0;i<34;i++){var b=document.createElement("i");b.style.animationDelay=(Math.random()*1.1).toFixed(2)+"s";w.appendChild(b)}
+</script>
+</body>
+</html>
